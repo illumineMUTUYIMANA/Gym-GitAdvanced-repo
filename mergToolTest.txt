@@ -1,1 +1,1 @@
-Hi, I am trying to do practice on using mergetool to solve conflict of merge
+modifying again the content in the main branch
